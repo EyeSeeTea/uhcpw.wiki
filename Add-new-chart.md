@@ -36,6 +36,9 @@ export const visualizationCustomizations: VisualizationCustomization = {
 };
 ```
 
+It's possible that would be necessary to edit infrastructure to allow new customizations.
+Advise: always that be possible follow Highcharts syntax
+
 3 - Test the chart
 
 4 - Test download feature comparing with download in Excel from dhis2
